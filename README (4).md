@@ -3,9 +3,9 @@
 
 # EXPERIMENT: COIN DETECTION USING IMAGE PROCESSING AND SIMPLE BLOB DETECTOR
 
-**Name:** KARNAM PAREESH NAIDU  
-**Register Number:** 212225230129  
-**Date:** 06-12-2026
+**Name:** NARENDRA KRISHNAN KS  
+**Register Number:** 212225240096
+**Date:** 13-12-2026
 
 ## 1. Aim
 To detect and count coins in an image using image processing techniques, morphological operations, and the Simple Blob Detector in OpenCV.
